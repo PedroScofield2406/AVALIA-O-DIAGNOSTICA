@@ -1,0 +1,85 @@
+body {
+background-color: #f0f0f0;
+font-family: sans-serif;
+display: flex;
+margin: 0;
+}
+
+#barra-lateral {
+width: 150px;
+background-color: white;
+padding: 20px;
+height: 100vh;
+border-right: 2px solid black;
+display: flex;
+flex-direction: column;
+gap: 20px;
+}
+
+#conteudo-centro {
+margin-left: 87px; 
+background-color: white;
+width: 613px;
+padding: 42px;
+}
+
+.botao-menu {
+cursor: pointer;
+width: 100%;
+padding: 10px 0;
+text-align: center;
+box-sizing: border-box;
+} 
+
+.bloco-usuario {
+border: 1px solid gray;
+padding: 11px;
+margin-bottom: 28px;
+}
+
+.nome-grande {
+font-weight: bold;
+font-size: 19px;
+margin-left: 12px;
+}
+
+.usuario-arroba {
+color: gray;
+margin-left: 4px;
+}
+
+#botao-editar {
+float: right;
+background-color: black;
+color: white;
+margin-top: 5px;
+}
+
+.area-postagem {
+padding: 18px;
+border: 1px solid #ccc;
+margin-bottom: 10px;
+}
+
+#campo-texto {
+width: 88%;
+height: 55px;
+margin-bottom: 12px;
+}
+
+#botao-postar {
+background-color: #111;
+color: white;
+padding: 6px 21px;
+}
+
+.cada-post {
+border: 1px solid red;
+margin-bottom: 22px;
+padding: 14px;
+}
+
+span {
+font-size: 11px;
+margin-right: 18px;
+}
